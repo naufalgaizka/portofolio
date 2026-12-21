@@ -4675,9 +4675,7 @@ export default function PortfolioPage() {
                     isDark ? "text-white" : "text-slate-900"
                   }`}
                 >
-                  IT &amp; WEB
-                  <br />
-                  DEVELOPER
+                  IT SUPPORT
                 </h3>
                 <p
                   className={`font-mono text-[11px] ${
